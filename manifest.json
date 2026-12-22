@@ -1,22 +1,22 @@
 {
-  "gameBuild": "2026.11.16.5901",
-  "translatedEntries": 4362,
-  "nativeEntries": 379,
+  "gameBuild": "2026.12.7.6067",
+  "translatedEntries": 4730,
+  "nativeEntries": 557,
   "originalHashes": {
-    "Brutal.ImGui.dll": "5ee33306e359e120d5be6caba6c835e2e38bb8dec9c300a82a5d71bb351ce42f",
-    "KSA.deps.json": "18d4045b5f383ffd45ed71ddfa2d87fbfbdfc086c5f6c5382fafd6b262c8017e",
-    "KSA.dll": "170c28aa34845026195c89a23c0f3c241db00ea4a8b86ef60ec097c32a7f8a39",
+    "Brutal.ImGui.dll": "8856589afa785ce3995b6fc30dc3310cd4f77a5bc236c67611755a6fca5b111d",
+    "KSA.deps.json": "d4ffdb9cad55ce89cfebce5ab5d83369560f6521c34706c93f2f4902fe437f0e",
+    "KSA.dll": "1580b79945f28abdcdbfaaca8124c3cc605cef62e7ce9f36e98cbd6fa621568b",
     "Content/Core/Languages.xml": "853d332bee80c488416ae0fe365914275e50f6cb80733a1dcfb0c9e4fad739ca"
   },
   "patchedHashes": {
     "Brutal.ImGui.dll": "a3a3b80063fcbd2921428fdfb29b0cf3017d0e5bb6db5af226dc13fae9c45bc8",
-    "KSA.deps.json": "02140b9cb6f4cbca1819bac1db185529a0ac95fa85fa0842734a7576fcdc91f4",
-    "KSA.dll": "d1c3720e2be76188c0ed122a5575851f008302239e05fa92a662f431aad82852",
+    "KSA.deps.json": "12391ff81560accd52010a7a627c7caa81c448704e866d88c7bec8c1c9353131",
+    "KSA.dll": "cbe067f144884bddbb053cde99133896453975df6cad67776d3f21d8433058e8",
     "KsaChinese.dll": "e4708c88eb351612841e3abaf93f8bffa4bacbe444f317fffa9a1ed619410f9a",
     "localization-language.txt": "67041b817c0b38645c8b100c37ebc2e0da3858fbb32faa4c338621794a666eba",
     "Content/Core/Languages.xml": "3ac65d33f191cbd15534b5149b54889653f4c4ccf4a5bc53f2741738d994136a",
-    "Content/Core/Languages/zh-Hans.resx": "c6f1453c57ffc3d3ab42774f8559441c18b372751e752f5de583ea6f13f95669",
-    "Content/Core/Languages/zh-Hans.ui.json": "a3e9d8b82bd95e6beeb2066cd74334217b5e4a94becd0079bf5f67a992cb16b4"
+    "Content/Core/Languages/zh-Hans.resx": "76f33ebe1f94b91be1d716f9b8d13d6e653298b9a5bffd678069b9f007b178c0",
+    "Content/Core/Languages/zh-Hans.ui.json": "88693f06779a456137d8ccd94513eaaedc4afca67cd7e3c5fe08876ef1e24335"
   },
   "files": {
     "KsaChinese.dll": "payload/KsaChinese.dll",
@@ -27,15 +27,15 @@
   "deltas": {
     "Brutal.ImGui.dll": {
       "path": "patches/Brutal.ImGui.dll.ksadelta.gz",
-      "sha256": "29012131caae4668372281bc274c52901b0f90cd5f14c2ece2174ed025dd2638"
+      "sha256": "c0ba51b32c7fd16508a6ab2eb0ded46a067cf92f9c8fe6d4cf4ff376829e2034"
     },
     "KSA.deps.json": {
       "path": "patches/KSA.deps.json.ksadelta.gz",
-      "sha256": "4bd10ecd4906b8ea824ab78d073aec8ced1e1fbc56648be39547e09900a9cc17"
+      "sha256": "ca5b65a477054a7713d2ae31f27a1c7c6fff787b8849f58851e2765668c09340"
     },
     "KSA.dll": {
       "path": "patches/KSA.dll.ksadelta.gz",
-      "sha256": "10df05f1deb2dbc9d63d20cd8672672731f540b0ede326ebd4abddff86218ca2"
+      "sha256": "b16b2f470cc471a43d053f961930307c6f5480f6e41226debe0e58fee00a4080"
     },
     "Content/Core/Languages.xml": {
       "path": "patches/Content__Core__Languages.xml.ksadelta.gz",

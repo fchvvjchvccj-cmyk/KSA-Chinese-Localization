@@ -1,13 +1,13 @@
-﻿{
-    "result":  "passed",
-    "checks":  5,
-    "powershellVersion":  "5.1.22621.6133",
-    "gameBuild":  "2026.11.16.5901",
-    "manifestSha256":  "4a7ff2de94b255a76ea26efe9b4bd91268a31d8b2caff058672c85f16ee2a9bd",
-    "intactPackageAccepted":  true,
-    "missingDllReported":  true,
-    "mismatchedDllHashesReported":  true,
-    "corruptedDeltaRejected":  true,
-    "gameDirectoryNotRequired":  true,
-    "gameStarted":  false
+{
+  "result": "passed",
+  "checks": 5,
+  "powershellVersion": "5.1.22621.6133",
+  "gameBuild": "2026.12.7.6067",
+  "manifestSha256": "30633273e2a5d05cf4a9a9efa4b45b873a8e6378c02e1050e905ae8a5b2bad33",
+  "intactPackageAccepted": true,
+  "missingDllReported": true,
+  "mismatchedDllHashesReported": true,
+  "corruptedDeltaRejected": true,
+  "gameDirectoryNotRequired": true,
+  "gameStarted": false
 }

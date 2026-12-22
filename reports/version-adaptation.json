@@ -1,24 +1,22 @@
 {
-  "gameBuild": "2026.11.16.5901",
-  "previousGameBuild": "2026.11.10.5801",
-  "assemblyVersion": "2026.11.16.5901",
+  "gameBuild": "2026.12.7.6067",
+  "previousGameBuild": "2026.11.16.5901",
+  "assemblyVersion": "2026.12.7.6067",
   "officialInstallerVerified": true,
-  "newDictionaryEntries": 213,
-  "revisedPartIdentifierTranslations": 7,
+  "newDictionaryEntries": 368,
+  "revisedDictionaryEntries": 2,
   "previousDictionaryKeysPreserved": true,
-  "nativeEntries": 379,
-  "newOrUncoveredNativeTranslations": 98,
-  "nativeBefore": 277,
-  "partTemplatesChecked": 265,
+  "nativeEntries": 557,
+  "nativeBefore": 379,
+  "partTemplatesChecked": 278,
   "resourceDescriptionsChecked": 66,
   "resourceTooltipsChecked": 104,
-  "scopedMethods": 69,
-  "uiFragments": 187,
+  "scopedMethods": 105,
+  "uiFragments": 271,
   "crossBuildHashesAccepted": false,
-  "visualScope": "仅后台验证，未打开游戏窗口，也未验证游戏画面、自动驾驶模组或整个 kFS 编译器的技术诊断。",
+  "visualScope": "仅后台验证，未打开游戏窗口或测试自动驾驶模组。",
   "runtimeChecks": {
-    "zh-Hans": 2577,
-    "en-US": 2577
-  },
-  "kfsScope": "基础界面术语已补译；编译器和虚拟机的底层诊断、技术说明、部分调试窗口仍可能保留英文。"
+    "zh-Hans": 2719,
+    "en-US": 2719
+  }
 }

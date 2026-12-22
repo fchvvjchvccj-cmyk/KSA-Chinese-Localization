@@ -1,7 +1,7 @@
 {
-  "gameBuild": "2026.11.16.5901",
+  "gameBuild": "2026.12.7.6067",
   "gameStarted": false,
   "userWindowsOpened": false,
   "result": "not-run",
-  "scope": "仅后台验证，未打开游戏窗口，也未验证游戏画面、自动驾驶模组或整个 kFS 编译器的技术诊断。"
+  "scope": "仅后台验证，未打开游戏窗口或测试自动驾驶模组。"
 }

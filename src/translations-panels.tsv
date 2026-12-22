@@ -563,7 +563,7 @@ Specular Irradiance|高光辐照度
 Specular|高光
 Spin Arc Limit|旋转弧限制
 Split Far|远端分割
-Split Lambda|分割系数
+Split Lambda|级联划分权重
 Split Near|近端分割
 Split radius fraction|分割半径比例
 Spoke Prominence|径向支撑突出度

@@ -1,0 +1,349 @@
+What you knew about {Body} came from a mod that isn't loaded. It has been set to the nearest known level.|有关 {Body} 的探测资料来自未加载的模组，已调整至最接近的已知等级。
+Not enough video memory to switch to {HostSystem} while running. Restart the game in that system to join.|显存不足，无法在运行中切换到 {HostSystem}。请在该星系中重启游戏后加入。
+The host is playing {HostSystem}, which isn't installed.|主机正在使用尚未安装的 {HostSystem}。
+The game restarted to load {Save}: switching systems without a restart would have run out of video memory.|已重启游戏以加载 {Save}，直接切换星系会耗尽显存。
+The game restarted to load {Save}, but that save is gone.|已重启游戏以加载 {Save}，但该存档已不存在。
+The game restarted to load {Save}, but its system isn't installed.|已重启游戏以加载 {Save}，但尚未安装该存档所需的星系。
+{Save} was made in {SaveSystem}, which isn't installed.|存档 {Save} 创建于 {SaveSystem}，尚未安装该星系。
+Mission Planner added a correction burn for step {Step}|任务规划器已为第 {Step} 步添加修正点火
+Mission Planner couldn't work out a correction for step {Step}|任务规划器无法算出第 {Step} 步的修正方案
+Mission Planner couldn't re-aim the burns after step {Step}: {Reason}|任务规划器无法重新调整第 {Step} 步之后的点火方向：{Reason}
+Mission Planner re-aimed the burns after step {Step} from where the vehicle is going|任务规划器已根据载具当前轨迹重新调整第 {Step} 步之后的点火方向
+First arrival at {Place}|首次抵达{Place}
+First flight over {Place}|首次飞越{Place}
+First landing at {Place}|首次在{Place}着陆
+First orbit of {Place}|首次进入环绕{Place}的轨道
+First vehicle in {Place}|首艘进入{Place}的载具
+First splashdown at {Place}|首次在{Place}溅落
+Arrived at {Body}: stay started|已抵达{Body}，开始停留
+Left {Body}|已离开{Body}
+Left {Body}: heading home|已离开{Body}，正在返航
+Home: mission complete|已返航，任务完成
+The next thing that happens to a kitten if nothing changes: its supply running low, then being impaired, incapacitated or dying without it, or radiation sickness or death from its radiation dose. Within a day the worst comes first, otherwise the soonest. Click to take control of that vehicle, or to open Life Support when it is the vehicle you control. Show or hide the clock from the View menu ({Key}).|显示照目前情况小猫航天员接下来会遇到的状况。补给将先告急，耗尽后可能导致行动受限、失去行动能力甚至死亡。辐射累积也可能引发辐射病或致死。一天内的事件优先显示最严重的一项，其他事件优先显示最早发生的一项。点击可接管对应载具，若已在控制该载具，则打开生命保障窗口。可在“视图”菜单中显示或隐藏倒计时（{Key}）。
+Take control of the vehicle you were controlling before|切回上一次控制的载具
+Show the next event for every vehicle|显示每艘载具的下一事件
+{Place}, {Body}|{Body} · {Place}
+DRY|干质量
+PART COUNT|部件数
+WET|湿质量
+ENGINEERING|工程参数
+This burn was changed without signal. It uploads at the next contact.|在无信号时修改了此次点火。下次恢复通信时将自动上传。
+No signal: the vehicle has no antenna.|无信号：载具没有天线。
+No signal: a planet or moon is in the way.|无信号：行星或卫星遮挡。
+No signal: out of range of every ground station and relay.|无信号：超出所有地面站和中继站的通信范围。
+No signal: the relay in reach has no power.|无信号：范围内的中继站已断电。
+Air and water come from the vehicle's tanks. Stock All fills them as far as they go; adding tank capacity needs the vehicle editor.|空气和水来自载具的储箱。“全部补给”会尽量加满储箱。要扩容，请使用载具编辑器。
+Air comes from the vehicle's air tanks shared by every kitten aboard. Each kitten breathes {Mass} kg a day.|空气由全体乘员共用的空气储箱提供。每只小猫航天员每天消耗 {Mass} 千克空气。
+Other zones on this vehicle. An open hatch joins two zones so their crew and supplies can move between them.|本载具上的其他分区。打开舱门可连通两个分区，让乘员和物资在其间通行。
+Fills the vehicle's air and water tanks to cover the crew plan plus a {Margin}% margin, or to full when that isn't enough. Tanks are never emptied.|按乘员计划所需量另加 {Margin}% 余量补充空气和水。容量不足时加满即可，不会排空储箱。
+Air and water come from the vehicle's tanks, but meals and CO₂ canisters must be stored in the crew's own zone.|空气和水来自载具的储箱，餐食和二氧化碳吸收罐必须存放在乘员所在的分区。
+Take control of this vehicle|接管此载具
+Even full, the vehicle's tanks can't cover the mission plus the margin. Add an air or water tank from the Life Support parts.|即使加满储箱也无法满足任务需求和预留余量。请从生命保障部件中添加空气储箱或水箱。
+Air and water come from tanks the whole vehicle shares. What the tanks hold now, what they hold when full, and what the mission plus the margin needs. Only tanks built for air or water count.|全载具共用空气和水。这里列出当前储量、满载容量和含余量的任务需求。只计入专用空气储箱和水箱。
+Times each leg as planned in the editor, counted from launch. Once the vehicle arrives, leaves or comes home, the real times are used.|从发射时刻起按编辑器中的计划计算各航段时间。载具实际抵达、离开或返航后，改用实际时间。
+Times the arrival from when your flight plan reaches the mission's destination, then adds the planned stay and trip home. Once the vehicle arrives, leaves or comes home, the real times are used.|按飞行计划抵达任务目的地的时刻计算到达时间，再加上计划停留和返航时长。载具实际抵达、离开或返航后，改用实际时间。
+A vehicle with kittens aboard, and how long its worst zone lasts. Selecting a tab shows that vehicle without taking control of it.|显示载有小猫航天员的载具及其补给最紧张的分区还能维持多久。选择标签页可查看该载具，无需接管。
+Water comes from the vehicle's water tanks shared by every kitten aboard. Each kitten drinks {Mass} kg a day.|水由全体乘员共用的水箱提供。每只小猫航天员每天饮用 {Mass} 千克水。
+The supply that runs out first on this vehicle, and the zone it runs out in with the current crew.|按当前乘员配置，载具上最先耗尽的物资及其所在分区。
+A zone is the habitat parts kittens can reach without EVA. Meals and CO₂ canisters stay in their zone. Air and water are shared across the vehicle.|无需舱外活动即可往来的居住舱段构成一个分区。餐食和二氧化碳吸收罐只供本区使用，空气和水由整艘载具共用。
+Made in {SaveSystem}. Every body it uses is in the running system, so it loads without switching.|创建于 {SaveSystem}。当前星系包含该存档所用的全部天体，可直接加载。
+Made in {SaveSystem}. Loading it switches the game to that system.|创建于 {SaveSystem}。加载时会切换到该星系。
+Made in {SaveSystem}, which isn't installed.|创建于 {SaveSystem}，尚未安装该星系。
+HDR|HDR
+Cubemap Reflections (Experimental)|立方体贴图反射（实验性）
+Delta-V Margin|Δv 余量
+Extra delta-V the Mission Planner adds to every step, as a share of it, before setting the stages against the steps. The figures are estimates, so a margin flags a plan that only just closes.|分配各级推进能力前，任务规划器按此比例为每步增加额外的 Δv 需求。由于各项数值均为估算值，预留余量可提示哪些计划仅勉强可行。
+Mission Planner|任务规划器
+Kitten Impaired or Incapacitated|小猫航天员行动受限或失去行动能力
+Life Support Running Low|生命保障物资告急
+Kitten Near a Lethal Radiation Dose|小猫航天员接近致死辐射剂量
+Probe Out of Control Before a Burn|探测器在点火前失控
+Probe Power Running Low Before a Burn|探测器在点火前电量不足
+Stop Time Warp|停止时间加速
+Moved the amount set.|已完成指定转移量。
+The From tanks are empty.|来源储箱已空。
+The From tanks are switched off. Turn their use back on in the part window.|来源储箱已禁用。请在部件窗口中重新启用。
+Set at least one tank as From.|请至少指定一个来源储箱。
+The pumps need electrical power and the batteries are empty.|泵需要电力，电池电量已耗尽。
+The To tanks hold none of what the From tanks hold.|目标储箱与来源储箱没有相同的物质。
+Set at least one tank as To.|请至少指定一个目标储箱。
+The From and To batteries aren't on the same electrical circuit.|来源电池与目标电池不在同一电路中。
+The To tanks are full.|目标储箱已满。
+No tanks chosen. Pick tanks on the vehicle, or set them as From or To under All.|尚未选择储箱。请在载具上选择储箱，或在“全部”中指定来源和目标。
+No batteries chosen. Pick batteries on the vehicle, or set them as From or To under All.|尚未选择电池。请在载具上选择电池，或在“全部”中指定来源和目标。
+{Count} more tanks hold no {Resource}.|另有 {Count} 个储箱没有{Resource}。
+{Count} more tanks aren't set up for {Resource}.|另有 {Count} 个储箱未配置为储存{Resource}。
+Click to add as From.|点击设为来源。
+Click to add as To.|点击设为目标。
+Click tanks on the vehicle to add or remove them. Esc or right-click stops.|点击载具上的储箱可添加或移除。按 Esc 或右键结束选择。
+Holds no {Resource}.|没有{Resource}。
+Not set up for {Resource}.|未配置为储存{Resource}。
+Not on the other side's electrical circuit.|与另一侧不在同一电路中。
+Already a From tank. Take it off there first.|已是来源储箱，请先从来源列表移除。
+Already a To tank. Take it off there first.|已是目标储箱，请先从目标列表移除。
+Click to remove.|点击移除。
+Use this transfer's departure burn, {DeltaV} m/s, as the delta-V of step {Step} in the Mission Planner, in place of its worked-out figure. Reset in the Mission Planner goes back to it.|将此次转移的出发点火速度增量 {DeltaV} m/s 用作任务规划器第 {Step} 步的 Δv，替代估算值。在任务规划器中点击“重置”可恢复估算值。
+This transfer goes somewhere other than the vehicle's mission destination.|此次转移的目的地与载具的任务目的地不同。
+Not on the vehicle|载具上没有此资源
+Mixtures|混合物
+Substances|物质
+Holds none of what the From tanks hold|没有与来源储箱相同的物质
+Full|已满
+Holds no {Resource}|没有{Resource}
+Not set up for {Resource}|未配置为储存{Resource}
+Not wired to the From batteries|未连接到来源电池
+Take every tank off both sides and stop.|清空两侧的储箱列表并停止转移。
+Take from this tank. Each From tank has its own pump, which uses electrical power while it runs.|从此储箱抽取。每个来源储箱都有独立的泵，运转时消耗电力。
+Take charge from this battery, up to 100 W.|从此电池取电，最高功率为 100 W。
+Move liquids and gases between tanks, or electric charge between batteries. Switching stops a running transfer.|在储箱间转移液体和气体，或在电池间转移电量。切换类型会停止当前转移。
+Stop after moving this much. Off, the transfer runs until the From tanks are empty or the To tanks are full.|达到指定转移量后停止。关闭此选项后，将持续转移至来源储箱排空或目标储箱装满。
+Click parts on the vehicle to add their tanks as From, or click again to take them off.|点击载具上的部件，将其储箱设为来源，再次点击即可移除。
+Click parts on the vehicle to add their tanks as To, or click again to take them off.|点击载具上的部件，将其储箱设为目标，再次点击即可移除。
+Take this tank off the transfer.|将此储箱移出转移列表。
+What to move. It also narrows the list to tanks that hold it, plus empty tanks, which can take anything. A mixture moves all its substances together at the From tank's ratio. All moves everything the From tanks hold, each tank at its own ratio.|选择要转移的资源。列表只显示含该资源的储箱及可接收任意资源的空储箱。选择混合物时，各成分按来源储箱中的比例一同转移。选择“全部”时，各来源储箱按各自的比例转移全部物质。
+All lists every tank or battery on the vehicle. Chosen lists only the From and To ones.|“全部”列出载具上所有储箱或电池，“已选”只列出指定的来源和目标。
+Fill this tank. With several To tanks, what moves is shared evenly between the ones with room.|填充此储箱。有多个目标储箱时，转入的资源会均分给尚有空间的储箱。
+Charge this battery. With several To batteries, the charge is shared evenly between the ones with room.|为此电池充电。有多个目标电池时，电量会均分给尚未充满的电池。
+Planning was cancelled.|已取消规划。
+Every step ahead has its burns.|后续各步均已安排点火。
+The mid-course correction for step {Step} couldn't be worked out.|无法算出第 {Step} 步的中途修正方案。
+Planning failed. The log has the details.|规划失败，详情见日志。
+The deorbit burn in step {Step} brings the vehicle down outside its landing site.|第 {Step} 步的离轨点火会使载具落在指定着陆区外。
+The transfer in step {Step} misses its target or hits something on the way.|第 {Step} 步的转移会错过目标或在途中发生碰撞。
+Step {Step} has no orbit to carry on from.|第 {Step} 步没有可供继续规划的轨道。
+No usable transfer was found for step {Step} in the next window.|在下一个窗口内未找到适用于第 {Step} 步的转移方案。
+Step {Step} can't be planned from where the vehicle will be by then.|按载具届时所在的位置，无法规划第 {Step} 步。
+Burns stop at the aerobrake in step {Step}: the orbit the air leaves can't be predicted. Plan the rest once the vehicle is in orbit.|点火规划止于第 {Step} 步的气动制动，无法预测穿过大气后的轨道。请在入轨后继续规划。
+Burns stop at the landing in step {Step}. Plan the rest once the vehicle is back in orbit.|点火规划止于第 {Step} 步的着陆。请在重新入轨后继续规划。
+The vehicle is already on its way for step {Step}, on a path that doesn't reach its body, and no correction burn brings it there.|载具已开始第 {Step} 步，但当前轨迹无法抵达目标天体，也无法通过修正点火抵达。
+The vehicle's path no longer reaches {Body}. Re-plan to correct it.|载具当前轨迹已无法抵达{Body}。请重新规划以修正。
+The vehicle's path now reaches {Body} at {Height} km, not the planned {Planned} km. Re-plan to correct it, or turn on Correct automatically below.|载具抵达{Body}时的高度现为 {Height} 千米，计划高度为 {Planned} 千米。请重新规划或启用下方的“自动修正”。
+Planning starts from the path your own burn in {When} leaves the vehicle on, and step {Step} can't be planned from there. Delete or change that burn to plan from the vehicle's orbit.|规划将从你在 {When} 后安排的点火所形成的轨道开始，无法从该轨道规划第 {Step} 步。请删除或修改此次点火，以便从载具所在轨道开始规划。
+A step ahead goes to a body that isn't in this star system, so no burns can be planned for it.|后续步骤的目标天体不在本星系中，无法为其规划点火。
+The time for the first of these burns has passed. Re-plan to work them out again.|首次点火的时刻已过。请重新规划以再次计算。
+The vehicle's path or its burns have changed since these burns were worked out, so they no longer fit. Re-plan to work them out again.|计算完成后，载具轨迹或点火安排已改变，原方案不再适用。请重新规划。
+Return to|返回至
+landed|已着陆
+passing|飞越中
+Where the plan starts|计划起点
+Arriving at {Body}, {Ago} ago|于 {Ago} 前抵达{Body}
+From here, now|从此时此地开始
+Landed on {Body}, {Ago} ago|于 {Ago} 前在{Body}着陆
+Launch from {Body}|从{Body}发射
+In orbit around {Body}, {Ago} ago|于 {Ago} 前进入环绕{Body}的轨道
+Done {Ago} ago|于 {Ago} 前完成
+Which step the new steps follow. Clicking a step's number picks it too. A transfer goes after the end of that step's visit, so the steps done at its body stay there.|选择在哪一步之后插入新步骤。也可点击步骤编号选择。转移会排在本次访问结束后，保留在该天体执行的各项操作。
+What to do at the body: pass it, stay in orbit, or land. It decides which steps the transfer brings.|选择飞越、留轨或着陆。这将决定转移时附带哪些步骤。
+The body to transfer to.|要转移到的目标天体。
+The step to add. A transfer goes to another body and brings the steps done there. The other kinds listed are the ones that fit where the vehicle is by then.|选择要添加的步骤。转移会前往另一颗天体并附带在那里执行的步骤。其余选项取决于载具届时所处的位置。
+Pick a body to transfer to first.|请先选择转移的目标天体。
+Add {Kind} at {Body}, after step {Step}.|在第 {Step} 步之后添加在{Body}执行的“{Kind}”。
+Add {Kind} at {Body}, at the end.|在末尾添加在{Body}执行的“{Kind}”。
+Add a transfer to {Body} and the steps done there, after step {Step}.|在第 {Step} 步之后添加前往{Body}的转移及在那里执行的步骤。
+Add a transfer to {Body} and the steps done there, at the end.|在末尾添加前往{Body}的转移及在那里执行的步骤。
+Slow down by dipping into the atmosphere instead of firing the engines.|掠入大气层减速，无需发动机点火。
+When the planner's burns for a transfer have been flown and the arrival is off plan, add a correction burn halfway to it on its own. Saved with this vehicle.|完成规划器安排的转移点火后，若预计抵达状态偏离计划，自动在航程中点添加一次修正点火。此设置随载具保存。
+Add these burns to the vehicle's burn plan. Any of the planner's future burns they replace are removed. Your own burns stay.|将这些点火加入载具的点火计划，移除被替代的规划器后续点火。保留你自行安排的点火。
+The step the vehicle is on now. A step is done when the vehicle reaches where it ends: in orbit after a launch or capture, inside the body's sphere of influence after a transfer, on the ground after a landing, or leaving after a flyby. Stays end when a later step does.|载具当前所处的步骤。达到目标即完成该步。发射或捕获后需入轨，转移后需进入目标天体的引力作用范围，着陆后需到达地面，飞越后需离开。停留在后续步骤完成时结束。
+Remove the planner's burns still to come from the burn plan. Your own burns stay. Plan burns makes them again.|从点火计划中移除规划器安排的后续点火，保留你自行安排的点火。点击“规划点火”可重新生成。
+The atmosphere does the braking, so no burn is counted. Type a figure for the final descent.|由大气减速，不计点火消耗。可手动输入最后下降阶段的速度增量。
+The total of the planner's burns still to come for this step, used instead of the worked-out or typed figure. Re-plan or Delete burns changes it.|规划器为本步安排的剩余点火总速度增量，将替代估算值或手动输入值。重新规划或删除点火会改变该值。
+Twice the cruise speed: speeding up, then slowing down. Only an antimatter drive reaches these speeds.|巡航速度的两倍，加速和减速各一次。只有反物质引擎能达到这种速度。
+This step needs no burn. Type a figure for corrections or a hop.|本步无需点火。可输入用于修正或短程跳跃的速度增量。
+Every step's delta-V plus the margin from Settings, Simulation, against what the stages deliver on this plan. Each stage's delta-V is split by where it's spent: the part spent on a launch or landing in air at that body's surface pressure, the rest in vacuum.|对比各步所需的 Δv（含“设置”中“模拟”页指定的余量）与各级可提供的 Δv。各级按使用环境分别计算。在大气中发射或着陆的部分按该天体表面气压计算，其余部分按真空计算。
+Your own figure, used instead of the worked-out one. Reset goes back to it.|手动输入值将替代估算值。点击“重置”可恢复估算值。
+The vehicle has already left on this transfer and no planner burns are left for it, so nothing more is counted.|载具已开始此次转移，规划器没有为其安排其他点火，因此不再计入额外消耗。
+Worked out for this craft from the bodies: escape and capture burns for transfers, and orbital speed plus gravity and drag losses for launches and landings. Type a figure to use your own.|根据载具和天体估算。转移计入逃逸与捕获点火，发射和着陆计入轨道速度、重力损失与阻力损失。也可手动输入数值。
+Throw these burns away. The burn plan stays as it is.|舍弃这些点火，保留现有点火计划。
+The steps were changed by hand. Picking another destination or plan above replaces them.|步骤已手动修改。在上方另选目的地或计划将覆盖这些修改。
+How high above the surface to arrive. It starts just above the atmosphere or the highest ground, or at 60% of the atmosphere's height when aerobraking.|抵达时相对地表的高度。默认略高于大气层上界或最高地形。采用气动制动时默认为大气层高度的 60%。
+When each supply runs out for the zone that runs shortest, counted from launch. Air and water are shared by the whole vehicle; meals and CO₂ canisters are kept in each zone. The same check as the Life Support window.|从发射时刻算起，补给最紧张的分区中各项物资耗尽的时间。空气和水全载具共用，餐食和二氧化碳吸收罐按分区存放。计算方式与生命保障窗口相同。
+When each supply runs out for the zone that runs shortest, counted from now with the Life Support window's mission timing. Air and water are shared by the whole vehicle; meals and CO₂ canisters are kept in each zone. The same check as the Life Support window.|从现在起，按生命保障窗口中的任务时间计算补给最紧张的分区中各项物资耗尽的时间。空气和水全载具共用，餐食和二氧化碳吸收罐按分区存放。计算方式与生命保障窗口相同。
+Move this visit to another body. The steps done there move with it, and their typed heights and delta-V are cleared.|将本次访问改到另一颗天体。相关步骤随之移至新天体，并清除手动输入的高度和 Δv。
+No stage with engines is left for this step, so its gravity and drag losses are left out.|本步已无配备发动机的级段可用，因此未计入重力损失和阻力损失。
+Open the Life Support window to see each zone's crew, supplies and stocking.|打开生命保障窗口，查看各分区的乘员、物资和补给情况。
+Open the Mission Planner to pick the trip and change its steps.|打开任务规划器，选择行程并修改步骤。
+Work out the burns for the steps still ahead, from the current step up to the next landing or aerobrake. Each transfer takes the cheapest one in its next window. You see them on the map and in a list before any are added.|从当前步骤开始，计算下一次着陆或气动制动前的所有点火。每次转移都选用下一个窗口中消耗最少的方案。添加前可在地图和列表中预览。
+Every step of the plan is done.|计划中的所有步骤均已完成。
+The current step is a launch, which you fly yourself. The planner picks up once the vehicle is in orbit.|当前步骤为发射，需要你自行操控。入轨后规划器将继续工作。
+The plan has no steps to make burns for.|计划中没有需要安排点火的步骤。
+Burns are planned from orbit. Launch first; the planner picks up once the vehicle is in orbit.|点火规划从轨道开始。请先发射，入轨后规划器将继续工作。
+Start the plan from where the vehicle is now: landed, in orbit, or on its way in. The steps are written again from here, replacing any you changed by hand.|从载具的当前位置开始规划，可从地面、轨道或抵达途中开始。将重新生成后续步骤并覆盖手动修改。
+The vehicle is on its way out of this body's sphere of influence. Plan from here once it is around the next body.|载具正飞离该天体的引力作用范围。请在进入下一个天体的引力作用范围后从当前位置规划。
+The vehicle's orbit dips into the air or the ground. Plan from here once it is in a stable orbit or has landed.|载具轨道穿过大气层或地面。请在进入稳定轨道或着陆后从当前位置规划。
+Start the plan from the launch, as it was made in the editor. The steps are written again from there, replacing any you changed by hand.|从编辑器中设定的发射点开始规划。将重新生成后续步骤并覆盖手动修改。
+Pick a trip in one go. Changing the destination or the plan writes the steps below again, replacing any you changed by hand.|一次选定整个行程。更改目的地或计划会重新生成下方步骤，覆盖手动修改。
+Remove this transfer and everything done at its destination.|移除此转移及在目的地执行的全部步骤。
+Remove the trip home, so the vehicle stays at its last destination.|移除返航行程，让载具留在最后一个目的地。
+Remove this step.|移除此步骤。
+Work out the planner's burns again from where the vehicle is now. Your own burns stay. The planner's future burns are replaced only when you create the new ones.|从载具当前位置重新计算规划器的点火方案。保留你自行安排的点火。只有创建新点火后才会替换规划器的后续点火。
+Keep this burn and work out the planner's burns after it again, starting from the orbit it leaves the vehicle on.|保留此次点火，从点火后的轨道重新计算规划器的后续点火。
+Go back to the value worked out for this step.|恢复本步的估算值。
+Where the trip home goes. The launch body is the usual choice. Picking another body rewrites the trip home and its landing for that body.|选择返航目的地。通常返回发射天体。选择其他天体后，将为其重新生成返航和着陆步骤。
+The plan's route. Each station is where the vehicle is after a step, on the row for landed, low orbit or arriving, and each segment is a step with its delta-V. Under it, each step that takes time, coloured by the life support leg it counts in.|计划路线。每个节点表示完成一步后载具所处的位置，按已着陆、低轨道或抵达中分行显示。每段连线代表一个步骤并标明 Δv。下方列出耗时步骤，颜色表示其所属的生命保障航段。
+Add new steps after this one. The line in the table shows where they go. Click again to add at the end.|在本步之后插入新步骤。表中横线标明插入位置。再次点击可改为在末尾添加。
+Where the steps begin. A plan made in the editor starts on the ground at the Launch Body. In flight it can start from where the vehicle is now instead, and switch back to the launch. Either way the trip home goes to the body it launched from.|步骤的起点。在编辑器中制定的计划从发射天体地面开始。飞行中可改从当前位置开始，也可切回发射点。两种情况下均返回发射天体。
+The stages run out this much short on this step, with the margin.|计入余量后，各级在本步仍缺少的速度增量。
+Days spent here. It starts at the plan's Stay. A stay before the trip home may last longer while it waits for the next transfer window.|在此停留的天数。初始值为计划中的停留时长。返航前可能需要延长停留时间，等待下一个转移窗口。
+Thrust against this body's surface gravity when the step starts. Under 1 the craft can't lift off or land under power.|本步开始时按该天体表面重力计算的推重比。小于 1 时载具无法起飞或进行动力着陆。
+AT-M1 Air Tank|AT-M1 空气储箱
+AT-M2 Air Tank|AT-M2 空气储箱
+WT-M1 Water Tank|WT-M1 水箱
+WT-M2 Water Tank|WT-M2 水箱
+QUICK PLAN|快速规划
+Edited|已编辑
+No crew: supplies aren't checked|没有乘员，无需检查补给
+Correct automatically|自动修正
+Off plan|偏离计划
+Re-plan|重新规划
+Planning burns|正在规划点火
+Plan burns|规划点火
+Delete burns|删除点火
+Re-plan after|从此处重新规划
+Step|步骤
+When|时间
+Create burns|创建点火
+None left|无剩余点火
+Transfer home|返航转移
+Capture|捕获
+Stay|停留
+Not in this star system|不在当前星系
+Aerobrake|气动制动
+Down to the ground|直达地面
+Dip to|掠入高度
+No engines|无发动机
+Working out the stages...|正在计算各级性能…
+Needed|所需
+ROUTE|路线
+done|已完成
+aero|气动
+Wait for window|等待窗口
+After|插入位置
+Arrive|抵达方式
+Pick a body|选择天体
+USE IN MISSION|用于任务
+Show|显示
+Pick To|选择目标
+Pick From|选择来源
+Limit amount|限制转移量
+Amount|转移量
+Stop|停止
+Moved|已转移
+Chosen|已选
+Drain this tank into every tank set to In. Runs until this tank is empty or they are full. Uses electrical power.|将此储箱的资源转入所有设为“输入”的储箱，直至此储箱排空或对方全部装满。需要电力。
+Fill this tank from every tank set to Out. Runs until this tank is full or they are empty. Uses electrical power.|从所有设为“输出”的储箱抽取资源，直至此储箱装满或对方全部排空。需要电力。
+Require Signal|需要通信信号
+Comms Range|通信范围
+Ground Station Range|地面站范围
+Line of Sight|视线无遮挡
+Relay Power|中继供电
+Signal Loss Leaves|失联时保留
+Comms|通信
+Uploaded burns only|仅执行已上传的点火
+Attitude only|仅姿态控制
+Not tracked yet|尚未跟踪
+Not required|无需信号
+No antenna|无天线
+Out of range|超出范围
+Signal|信号
+Path home|返回基地的通信路径
+RANGE TO GROUND|对地通信距离
+RELAYING FOR|中继服务对象
+Here now|当前位置
+Nowhere listed|未列出地点
+None yet|暂无
+Auto burn needs signal: this burn was changed without signal and uploads at the next contact.|自动点火需要信号。此次点火在失联时修改，将在恢复通信后上传。
+COMMS LINKS|通信链路
+COMMS PATHS|通信路径
+STATION RANGES|地面站范围
+VEHICLE RANGES|载具通信范围
+RANGES FOR|显示范围
+Flown|当前载具
+Destinations|目的地
+No vehicle has reached this body yet. Its destinations show once one arrives.|尚无载具抵达该天体。首次抵达后即可查看其目的地。
+How|到达方式
+Visits|访问次数
+VISITED|已访问
+NOT VISITED|未访问
+FIRST DATE|首次访问日期
+Show on map|在地图上显示
+Any|不限
+Splashed|已溅落
+Flying|飞行中
+In orbit|在轨
+In SOI|引力作用范围内
+Registry|登记表
+Kitten firsts|小猫航天员首次到访
+Vessels at destinations|目的地的载具
+Situations|所处状态
+Within|所属区域
+Where|位置
+whole body|整个天体
+Authored|预设
+Circle|圆形
+Outline|轮廓
+Firsts|首次到访
+Destinations a kitten has reached for the first time in its career. Hover a count to list them by body.|小猫航天员在职业生涯中首次抵达的目的地。悬停在次数上可按天体查看列表。
+Or click a green habitat on the vehicle. Esc or right-click stops.|也可点击载具上的绿色居住舱。按 Esc 或右键结束选择。
+Pick on vehicle|在载具上选择
+Center of Mass: Hidden (grey: dry, blue: wet)|质心：已隐藏（灰色为干质量，蓝色为湿质量）
+Center of Mass: Shown (grey: dry, blue: wet)|质心：已显示（灰色为干质量，蓝色为湿质量）
+Open Editor|打开编辑器
+the editor is closed or collapsed|编辑器已关闭或折叠
+Shoreline|海岸线
+Camera poses|相机姿态
+Wave damping|波浪衰减
+Shore damping bias|近岸衰减偏移
+Shore damp start|近岸衰减起点
+Water depth from the coarse heightmap at which the waves are already flat|粗略高度图中波浪完全平息时的水深
+Water depth past the bias over which the waves grow from flat to full height|超过偏移值后，波浪从平静恢复至完整波高所需的水深差
+Draw signal paths home. A link is green while it uses under half its range, yellow to 90%, and orange beyond, where it is about to drop. A vehicle without signal gets a dashed red line to the link it came closest to making. Needs the Require Signal rule.|绘制返回基地的通信路径。链路距离不足量程的一半时为绿色，达到一半至九成时为黄色，超过九成时为橙色，表示即将失联。失联载具以红色虚线标出最接近连通的链路。需启用“需要通信信号”。
+The path home of the vehicle being flown, or of every vehicle with a signal.|显示当前载具或所有有信号载具通往基地的通信路径。
+Draw where the vehicle being flown can reach each ground station, as dotted shells at half, nine tenths and all of its range, coloured as the links are. Needs the Require Signal rule.|显示当前载具与各地面站的通信范围。在量程的五成、九成和全程处绘制虚线球面，颜色与链路一致。需启用“需要通信信号”。
+Draw each vehicle's range to a ground station around it, as dotted shells at half, nine tenths and all of its range, coloured as the links are. The flown vehicle's range needs vehicle control taken in the map. Needs the Require Signal rule.|在每艘载具周围显示其对地通信范围。在量程的五成、九成和全程处绘制虚线球面，颜色与链路一致。要查看当前载具的范围，需先在地图中接管。需启用“需要通信信号”。
+The range of the vehicle being flown, or of every vehicle. The vehicles nearest the camera are drawn first.|显示当前载具或所有载具的通信范围，优先绘制离相机最近的载具。
+No file open.\n\nNew to kFS? Start from an example:\nFile > Examples copies one into the\nworkspace and opens it.\n\nOr pick a file on the left, or make one\nwith File > New File... (.c or .kasm).\n|尚未打开文件。\n\n初次使用 kFS？从示例开始吧。\n选择“文件 > 示例”可将示例复制到工作区并打开。\n\n也可从左侧选择文件，或通过“文件 > 新建文件…”创建 .c 或 .kasm 文件。\n
+Engine Cycle|发动机循环
+The feed system is not modeled.|未模拟推进剂供应系统。
+The engine is fed by high pressure in the propellant tanks, which are very simple but can become very heavy.|利用推进剂储箱内的高压向发动机供给推进剂。结构简单，但储箱可能非常重。
+A small secondary rocket engine drives high-power propellant pumps with its exhaust gas. This gas is dumped overboard at the cost of some specific impulse.|用小型辅助火箭发动机的燃气驱动大功率推进剂泵。燃气随后直接排出，会损失部分比冲。
+Method by which propellant(s) are delivered to the engine.|向发动机输送推进剂的方式。
+Nozzle Count:|喷管数量：
+Sends thrust chamber exhaust through this number of identical nozzles. Additional nozzles increase thrust.|推力室燃气经此数量的相同喷管排出。增加喷管可提高推力。
+Turbine Exhaust Nozzle Count:|涡轮排气喷管数量：
+Sends turbine exhaust through this number of identical nozzles. Nozzles divide the flow evenly.|涡轮排气均匀分配给指定数量的相同喷管。
+Feed System (Advanced)|供应系统（高级）
+Detailed options for the propellant feed system.|推进剂供应系统的详细设置。
+Feed Pressure Drop:|供应压降：
+How far above chamber pressure the propellant must be delivered to ensure stable flow, as a fraction of chamber pressure. Realistic values: 40-80%.|为保证稳定流动，推进剂供应压力需高于燃烧室压力。此值为两者差值占室压的比例，常见范围为 40% 至 80%。
+Turbomachinery Efficiency:|涡轮泵综合效率：
+Pump efficiency multiplied by turbine efficiency. Lower values make the gas generator burn more propellant to drive the pumps. Realistic values: 20% to 60%.|泵效率与涡轮效率的乘积。效率越低，燃气发生器驱动泵所需的推进剂越多。常见范围为 20% 至 60%。
+Turbine Inlet Temperature:|涡轮入口温度：
+Temperature limit of the turbine blades. Hotter turbine gas is more efficient, but requires more advanced materials. Realistic values: 850-1120 K.|涡轮叶片的耐温上限。燃气越热，效率越高，对材料要求也越高。常见范围为 850 至 1120 K。
+Tank Pressure Max:|储箱压力上限：
+Don't require tank pressure above this value. Instead, assume a boost pump will make up the difference between this pressure and engine pump inlet pressure (if required).|储箱压力要求不超过此值。若发动机泵所需的入口压力更高，假定由增压泵补足压差。
+Returns every design parameter to its default. The propellant, engine cycle and nozzle type stay as they are.|将全部设计参数恢复为默认值。保留所选推进剂、发动机循环和喷管类型。
+Turbine power shortfall|涡轮功率不足
+The turbine can't supply the pump enough power to deliver propellant to the engine. Increase feed system performance or lower chamber pressure.|涡轮无法为推进剂泵提供足够功率。请提升供应系统性能或降低室压。
+No mixture ratio of these propellants can burn cool enough to meet the turbine inlet temperature limit.|这些推进剂在任何混合比下的燃烧温度都高于涡轮入口温度上限。
+Thrust Chamber|推力室
+Nozzle(s)|喷管
+The ratio of the nozzle exit area to the nozzle throat area. Realistic values: 15:1-300:1.|喷管出口面积与喉部面积之比。常见范围为 15:1 至 300:1。
+Gas Generator|燃气发生器
+Pump|泵
+Pump Discharge Pressure|泵出口压力
+The pressure the pumps deliver, covering the chamber pressure plus the injector and cooling jacket pressure drops.|泵的供给压力，需克服燃烧室压力以及喷注器和冷却夹套的压降。
+Pump Power|泵功率
+The shaft power the pumps, including any boost pumps, draw from the turbine.|各泵（包括增压泵）从涡轮获取的轴功率。
+The tank pressure limit is below this pump's inlet minimum, so a boost pump raises the pressure on the way in. Its work is included in the pump power.|储箱压力上限低于此泵所需的最低入口压力，因此由增压泵提高入口压力。其功耗已计入泵功率。
+Injector Feed Pressure|喷注器供给压力
+The pressure propellant needs on its way into the chamber, covering the injector and cooling jacket pressure drops.|推进剂进入燃烧室所需的压力，已计入喷注器和冷却夹套的压降。
+The propellant tank must be kept at this pressure or above to feed propellant into the engine at full throttle.|要在满推力下向发动机供给推进剂，储箱压力不得低于此值。
+Mixture Ratio|混合比
+The oxidizer-to-fuel mass ratio fed into the gas generator.|进入燃气发生器的氧化剂与燃料的质量比。
+Turbine Inlet Temperature|涡轮入口温度
+The temperature of the gas entering the turbine.|进入涡轮的燃气温度。
+Turbine Outlet Temperature|涡轮出口温度
+The temperature of the exhaust after being cooled by expanding through the turbine.|燃气在涡轮中膨胀冷却后的排气温度。
+Turbine Outlet Pressure|涡轮出口压力
+The pressure of the exhaust after being expanded through the turbine.|燃气在涡轮中膨胀后的排气压力。

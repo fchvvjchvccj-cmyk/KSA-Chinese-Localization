@@ -54,8 +54,6 @@
   "KSA.Part::DrawPartInfo": {
     "Tank '": "储箱 '",
     "Grain Segment '": "药柱分段 '",
-    "Engine Core '": "发动机核心 '",
-    "Nozzle '": "喷管 '",
     "Habitat": "居住舱"
   },
   "KSA.RadiationShield::DrawPartInfo": {
@@ -185,12 +183,12 @@
     "Lasts ": "还可维持 ",
     "Out": "耗尽"
   },
-  "KSA.LifeSupportWindow/Window::AppendMissionTab": {
+  "KSA.LifeSupportWindow/Window::AppendVehicleMissionTab": {
     "short ": "不足 ",
     "enough": "充足",
     "not used": "未使用"
   },
-  "KSA.LifeSupportWindow/Window::AppendMissionVerdict": {
+  "KSA.LifeSupportWindow/Window::AppendVehicleMissionVerdict": {
     " · Enough for its legs": " · 本区所需物资充足",
     " · Not used on this mission": " · 此任务不使用本区"
   },
@@ -230,14 +228,14 @@
     " meals, ": " 份餐食，",
     " canisters": " 个二氧化碳吸收罐"
   },
-  "KSA.LifeSupportWindow/Window::DrawMissionSupplies": {
+  "KSA.LifeSupportWindow/Window::DrawVehicleMissionSupplies": {
     " runs out in ": " 距离耗尽还有 ",
     " runs out at ": " 耗尽于 "
   },
-  "KSA.LifeSupportWindow/Window::DrawMissionTiming": {
+  "KSA.LifeSupportWindow/Window::DrawVehicleMissionTiming": {
     " left": " 剩余"
   },
-  "KSA.LifeSupportWindow/Window::DrawMissionWorstLine": {
+  "KSA.LifeSupportWindow/Window::DrawVehicleMissionWorstLine": {
     " · Zone ": " · 居住区 "
   },
   "KSA.LifeSupportWindow/Window::DrawWorstLine": {
@@ -259,17 +257,18 @@
     "From ": "来源：",
     "Move supplies": "转移物资"
   },
-  "KSA.MissionPicker::AppendSummary": {
-    "Custom · ": "自定义 · "
+  "KSA.VehicleMissionPicker::AppendSummary": {
+    "Custom · ": "自定义 · ",
+    " · Edited": " · 已编辑"
   },
-  "KSA.MissionPicker::AppendPlan": {
+  "KSA.VehicleMissionPicker::AppendPlan": {
     "Flyby": "飞掠",
     "Land": "着陆",
     "Orbit": "入轨",
     "Return": "往返",
     "One way": "单程"
   },
-  "KSA.MissionPicker::DrawBreakdown": {
+  "KSA.VehicleMissionPicker::DrawBreakdown": {
     " isn't in this star system.": " 不在当前恒星系内。",
     "A flyby of ": "飞掠 ",
     " can't come straight back. Pick Orbit, Land or One way.": " 后无法直接返航。请选择入轨、着陆或单程。",
@@ -277,13 +276,16 @@
     "Stay ": "停留 ",
     "Back ": "返程 "
   },
-  "KSA.MissionPicker::DrawTankSupply": {
+  "KSA.VehicleMissionPicker::DrawTankSupply": {
     ": holds ": "：现有 ",
     " · tanks fit ": " · 储箱可容纳 ",
     " · mission needs ": " · 任务需要 ",
     "Needs ": "还需 ",
     " more ": " ",
-    ": add a tank and set its Role Affinity to ": "：请添加储箱，并将其“供给对象”设为"
+    ": add a ": "：请从生命保障部件中添加",
+    " tank from Life Support": "储箱",
+    "air": "空气",
+    "water": "水"
   },
   "KSA.ResourcesPanel::DrawRows": {
     " · ZONE ": " · 居住区 "
@@ -292,7 +294,7 @@
     " kitten": " 名小猫航天员",
     " kittens": " 名小猫航天员"
   },
-  "KSA.SupplyBars::DrawMissionLine": {
+  "KSA.SupplyBars::DrawVehicleMissionLine": {
     "last leg ends ": "最后一段结束于 "
   },
   "KSA.Vehicle::CreditAvionics": {
@@ -321,7 +323,161 @@
     ": probe core standing by until the S": "：探测器核心将在 S",
     " radiation storm passes.": " 级辐射风暴结束后恢复运行。"
   },
-  "KSA.ZoneMission::AppendShortBy": {
+  "KSA.ZoneVehicleMission::AppendShortBy": {
     " short by ": "还差 "
+  },
+  "KSA.Part::DrawRocketInfo": {
+    "Rocket '": "火箭发动机 '",
+    "Core '": "发动机核心 '",
+    "Nozzle '": "喷管 '"
+  },
+  "KSA.VehicleMissionPlannerWindow/Window::DrawLifeSupport": {
+    " spare": " 富余",
+    " · Zone ": " · 居住区 "
+  },
+  "KSA.VehicleMissionPlannerWindow/Window::DrawLifeSupportTooltip": {
+    ", mission ": "，任务需求 "
+  },
+  "KSA.VehicleMissionPlannerWindow/Window::DrawBurnRow": {
+    "in ": "倒计时 "
+  },
+  "KSA.VehicleMissionPlannerWindow/Window::DrawPreviewTable": {
+    " burns, ": " 次点火，",
+    " burn, ": " 次点火，"
+  },
+  "KSA.VehicleMissionPlannerWindow/Window::DrawDeltaV": {
+    " short": " 缺口"
+  },
+  "KSA.VehicleMissionPlannerWindow/Window::DrawFlownDeltaV": {
+    " m/s, under way": " m/s，进行中",
+    " m/s from burns": " m/s（点火计划）",
+    " short": " 缺口"
+  },
+  "KSA.VehicleMissionPlannerWindow/Window::DrawTotals": {
+    "Needed ": "需要 ",
+    " m/s with a ": " m/s，预留 ",
+    "% margin, stages carry ": "% 余量，各级可提供 ",
+    " m/s short": " m/s 缺口",
+    " m/s to spare": " m/s 富余"
+  },
+  "KSA.VehicleMissionPlannerWindow/Window::DrawStageBars": {
+    "Step ": "步骤 ",
+    " m/s with the margin": " m/s（含余量）",
+    "Sequence ": "序列 ",
+    " m/s on this plan, ": " m/s（按计划），",
+    " m/s in vacuum, vacuum Isp ": " m/s（真空），真空比冲 "
+  },
+  "KSA.VehicleMissionPlannerWindow/Window::SetSegmentTooltip": {
+    "Step ": "步骤 ",
+    ", done": "，已完成",
+    " with the margin": "（含余量）",
+    ", TWR ": "，推重比 ",
+    " m/s short": " m/s 缺口"
+  },
+  "KSA.VehicleMissionPlannerWindow/Window::DrawRunOut": {
+    " runs out": "耗尽",
+    " · Zone ": " · 居住区 "
+  },
+  "KSA.VehicleMissionPlannerWindow/Window::DrawTimelineBar": {
+    ", counts in ": "，计入"
+  },
+  "KSA.VehicleMissionPlannerWindow/Window::LegName": {
+    "Out": "去程",
+    "Back": "返程",
+    "Stay": "停留"
+  },
+  "KSA.LifeSupportWindow/Window::DrawVehicleMissionLegEvent": {
+    "Arrived ": "已抵达 "
+  },
+  "KSA.CommsStatusText::AppendHop": {
+    " of ": " / "
+  },
+  "KSA.CommsStatusText::AppendLossReason": {
+    "a planet or moon": "行星或卫星",
+    " is in the way": "遮挡",
+    "relay ": "中继站 ",
+    " has no power": " 已断电",
+    "the relay has no power": "中继站已断电",
+    "no antenna": "无天线",
+    "out of range": "超出范围"
+  },
+  "KSA.CommsStatusText::AppendStatus": {
+    "Relay only: via ": "仅中继：经由",
+    "a relay": "中继站",
+    " to ": " 至 ",
+    " hops": " 跳",
+    "Lost: ": "信号丢失："
+  },
+  "KSA.CommsStatusText::ControlName": {
+    "Full": "完全控制"
+  },
+  "KSA.CommsRulesUi::.cctor": {
+    "Full": "完全控制"
+  },
+  "KSA.GaugeButtonComms::OnHovered": {
+    "Signal: ": "信号：",
+    "\nControl: ": "\n控制："
+  },
+  "KSA.Vehicle::UpdateSignalControl": {
+    ": signal regained.": "：通信已恢复。",
+    " lost signal: ": " 信号丢失：",
+    ". No control: only uploaded burns fly.": "。无法操控，仅执行已上传的点火。",
+    ". Attitude control only.": "。仅可控制姿态。"
+  },
+  "KSA.Vehicle::HoldWithoutSignal": {
+    ": auto burn stopped. The burn was changed without signal and uploads at the next contact.": "：自动点火已停止。此次点火在无信号时修改，将在恢复通信后上传。"
+  },
+  "KSA.Vehicle::DrawCommsSection": {
+    " vehicles": " 艘载具",
+    " vehicle": " 艘载具",
+    "  and ": "  另有 ",
+    " more": " 艘"
+  },
+  "KSA.Vehicle/ControlsLockout::AlertIfNoFullControl": {
+    "Manual ": "手动",
+    " controls disabled: no signal, attitude control only!": "控制已禁用：无信号，仅可控制姿态！"
+  },
+  "KSA.Vehicle/ControlsLockout::AlertIfNoAttitudeControl": {
+    "Manual ": "手动",
+    " controls disabled: no signal, only uploaded burns fly!": "控制已禁用：无信号，仅执行已上传的点火！"
+  },
+  "KSA.ResourceTransferSection::DrawStartStop": {
+    " batteries · ": " 块电池 · ",
+    " W per From battery": " W/来源电池",
+    " tanks · ": " 个储箱 · ",
+    " L/s per From tank": " L/s/来源储箱",
+    "Moved ": "已转移 "
+  },
+  "KSA.ResourceTransferSection::DrawChosenBatterySide": {
+    "To": "目标"
+  },
+  "KSA.ResourceTransferSection::DrawChosenSide": {
+    "To": "目标"
+  },
+  "KSA.ResourceTransferSection::SideButton": {
+    "To": "目标"
+  },
+  "KSA.ResourceTransferSection::SideButtonSize": {
+    "To": "目标"
+  },
+  "KSA.DestinationBrowserWindow/Window::AppendAgo": {
+    " ago": "前"
+  },
+  "KSA.DestinationRegistryWindow::DrawRegistry": {
+    " destinations": " 个目的地",
+    " of ": " / "
+  },
+  "KSA.DestinationRegistryWindow::DrawVisits": {
+    " destinations visited, ": " 个已访问目的地，",
+    " vessels tracked": " 艘跟踪中的载具"
+  },
+  "KSA.DestinationRegistryWindow::DrawWhere": {
+    " points": " 个点"
+  },
+  "KSA.EngineDesigner::DrawMinimumTankPressure": {
+    " Tank Pressure": "储箱压力"
+  },
+  "KSA.EngineDesigner::DrawBoostPressureRise": {
+    " Boost Pump Pressure Rise": "增压泵压升"
   }
 }

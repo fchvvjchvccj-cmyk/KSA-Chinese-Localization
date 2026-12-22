@@ -138,10 +138,14 @@ CoreFuelTankB_Prefab_BaypartTankC|舱内储箱 C
 CoreFuelTankB_Prefab_BaypartTankD|舱内储箱 D
 CoreIVASpaceA_Prefab_MediumCapsuleA|中型指令舱内部 A
 CoreLandingA_Prefab_MediumLandingLegA|中型着陆支架 A
+CoreLifeSupportA_Prefab_AirTankA|AT-M1 空气储箱
+CoreLifeSupportA_Prefab_AirTankB|AT-M2 空气储箱
 CoreLifeSupportA_Prefab_HabitatModule2W4H|HM-2 居住舱模块
 CoreLifeSupportA_Prefab_HabitatModule3W6H|HM-3 居住舱模块
 CoreLifeSupportA_Prefab_SupplyLockerA|SL-M1 物资储物柜
 CoreLifeSupportA_Prefab_SupplyLockerB|SL-M2 物资储物柜
+CoreLifeSupportA_Prefab_WaterTankA|WT-M1 水箱
+CoreLifeSupportA_Prefab_WaterTankB|WT-M2 水箱
 CorePassageA_Prefab_HatchAVariantA|通道舱门 A
 CorePassageA_Prefab_HatchAVariantB|通道舱门 B
 CorePassageA_Prefab_HatchAVariantC|通道舱门 C
@@ -318,6 +322,15 @@ CoreStructuralA_Prefab_Truss1W2HGirderA|桁架 1W2HGirderA
 CoreStructuralA_Prefab_Truss1W2HGirderB|桁架 1W2HGirderB
 CoreStructuralA_Prefab_Truss1WAdapterA|桁架 1WAdapterA
 CoreStructuralA_Prefab_Truss1WAdapterB|桁架 1WAdapterB
+CoreThermalA_Prefab_Heatshield2HalfWA|防热盾 2.5W-A
+CoreThermalA_Prefab_Heatshield2HalfWFairingA|防热盾整流罩 2.5W-A
+CoreThermalA_Prefab_Heatshield2HalfWFairingB|防热盾整流罩 2.5W-B
+CoreThermalA_Prefab_Heatshield2WA|防热盾 2W-A
+CoreThermalA_Prefab_Heatshield2WFairingA|防热盾整流罩 2W-A
+CoreThermalA_Prefab_Heatshield2WFairingB|防热盾整流罩 2W-B
+CoreThermalA_Prefab_Heatshield3WA|防热盾 3W-A
+CoreThermalA_Prefab_Heatshield3WFairingA|防热盾整流罩 3W-A
+CoreThermalA_Prefab_Heatshield3WFairingB|防热盾整流罩 3W-B
 CoreUtilityA_Prefab_HandrailA|扶手 A
 CoreUtilityA_Prefab_LadderA|梯子 A
 CoreUtilityA_Prefab_ParachuteBayA|降落伞舱
