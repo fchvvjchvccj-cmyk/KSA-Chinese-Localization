@@ -3,7 +3,7 @@
   "powershellVersion": "5.1.22621.6133",
   "installationHashesMatch": true,
   "repeatedInstall": true,
-  "sameBuildUpgrade": false,
+  "sameBuildUpgrade": true,
   "unknownFileProtectedWithoutChanges": true,
   "wrongVersionRejectedWithoutChanges": true,
   "corruptedDeltaRejectedWithoutChanges": true,
